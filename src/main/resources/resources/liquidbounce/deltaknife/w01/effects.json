@@ -1,0 +1,2391 @@
+{
+  "format": "RBE1",
+  "materials": {
+    "blade": {
+      "scalars": {
+        "SparkleTiling": 1.0,
+        "SparkleHight": 3.0,
+        "EnergyHardness": 0.001,
+        "ScanSpeed": 0.1,
+        "EnergyWidth": 0.01,
+        "EnergyMaskPow_Pattern": 4.0,
+        "[Iridescence]Range": 10.0,
+        "EnergyMaskPow_Line": 6.0,
+        "SparkleEmissiveStr": 3.0,
+        "EnergyIntensity_Pattern": 3.0,
+        "Scale": 50.0,
+        "BaseColorBrightness": 1.0,
+        "SparkleBaseIntensity": 1.0,
+        "[LQ]BaseColorBrightness": 0.75,
+        "SparkleSpeed": 0.05,
+        "[Iridescence]Exp": 0.25,
+        "ScanWidth": 0.08,
+        "LocalPosMult": 0.01,
+        "EnergyIntensity_All": 3.0,
+        "ScanManualOn": 0.0,
+        "ScanManualProgress": 0.0,
+        "EnergyIntensity_Line": 0.0,
+        "TranslucentColorLerp": 0.0,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "TranslucentColor": [
+          0.159363,
+          0.262269,
+          0.611111,
+          1.0
+        ],
+        "EmissiveColor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ColorLerp01": [
+          0.077876,
+          0.079302,
+          0.973445,
+          1.0
+        ],
+        "ColorLerp02": [
+          0.0,
+          0.503979,
+          0.930111,
+          1.0
+        ],
+        "ColorLerp03": [
+          0.0,
+          0.181463,
+          1.0,
+          1.0
+        ],
+        "LocalToMeshY": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "EnergyColor": [
+          0.231102,
+          0.953548,
+          1.0,
+          1.0
+        ],
+        "LocalToMeshX": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "0.ScanUVTransform": [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "LocalToMeshZ": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "ProjectPivotOffset": [
+          0.0,
+          0.0,
+          8.0,
+          0.0
+        ]
+      },
+      "textures": {
+        "BaseColorMap": {},
+        "NormalMap": {},
+        "MRAMap": {},
+        "UniqueMap": {}
+      },
+      "unserializedDefaults": [
+        {
+          "name": "[Iridescence]Contrast",
+          "exportIndex": 18,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "[Iridescence]Offest",
+          "exportIndex": 19,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "EnergyIntensity_Line",
+          "exportIndex": 26,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualOn",
+          "exportIndex": 29,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualProgress",
+          "exportIndex": 31,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "TranslucentColorLerp",
+          "exportIndex": 32,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualOn",
+          "exportIndex": 34,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualOn",
+          "exportIndex": 35,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualOn",
+          "exportIndex": 40,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualProgress",
+          "exportIndex": 43,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ProjectPivotOffset",
+          "exportIndex": 59,
+          "type": "MaterialExpressionVectorParameter"
+        }
+      ],
+      "parent": {},
+      "basePropertyOverrides": {
+        "bMiniWorldShadingType": true,
+        "ShadingRate": "MSR_2x2",
+        "bEnableSeparateTranslucency": true,
+        "SoftDepthOffsetValue": 0.3333,
+        "OpacityMaskClipValue": 0.3333,
+        "bOutputsVelocity": true
+      }
+    },
+    "screen": {
+      "scalars": {
+        "LocalPosMult": 0.01,
+        "EnergyRadius": 0.28,
+        "Progress": 1.15,
+        "ScreenEmissiveStr": 2.0,
+        "Layer1_Tiling": 0.1,
+        "Layer2_Tiling": 0.2,
+        "ScreenFlowSpeed": -0.5,
+        "Layer0_Tiling": 1.0,
+        "EnergyOn": 0.0,
+        "EnergyHardness_Screen": 0.5,
+        "RefractionDepthBias": 0.0
+      },
+      "vectors": {
+        "EnergyColor": [
+          0.078125,
+          0.007322,
+          0.074633,
+          1.0
+        ],
+        "LocalToMeshY": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "LocalToMeshX": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "0.ScanUVTransform": [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "LocalToMeshZ": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "ProjectPivotOffset": [
+          0.0,
+          0.0,
+          8.0,
+          0.0
+        ]
+      },
+      "textures": {},
+      "unserializedDefaults": [
+        {
+          "name": "Bang",
+          "exportIndex": 11,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "EnergyHardness_Screen",
+          "exportIndex": 12,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "EnergyOn",
+          "exportIndex": 13,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScanManualProgress",
+          "exportIndex": 14,
+          "type": "MaterialExpressionScalarParameter"
+        },
+        {
+          "name": "ScreenUVOffset",
+          "exportIndex": 21,
+          "type": "MaterialExpressionVectorParameter"
+        },
+        {
+          "name": "ProjectPivotOffset",
+          "exportIndex": 24,
+          "type": "MaterialExpressionVectorParameter"
+        }
+      ],
+      "parent": {},
+      "basePropertyOverrides": {
+        "bMiniWorldShadingType": true,
+        "ShadingRate": "MSR_2x2",
+        "ShadingModel": "MSM_Unlit",
+        "bEnableSeparateTranslucency": true,
+        "SoftDepthOffsetValue": 0.3333,
+        "OpacityMaskClipValue": 0.3333,
+        "bOutputsVelocity": true
+      }
+    }
+  },
+  "textures": {
+    "normal": {
+      "file": "textures/weapon/w01/normal.png",
+      "identifier": "blockdelta:textures/weapon/w01/normal.png",
+      "colorSpace": "linear",
+      "normalConvention": "DirectX"
+    },
+    "mra": {
+      "file": "textures/weapon/w01/mra.png",
+      "identifier": "blockdelta:textures/weapon/w01/mra.png",
+      "colorSpace": "linear"
+    },
+    "special_mask": {
+      "file": "textures/weapon/w01/special_mask.png",
+      "identifier": "blockdelta:textures/weapon/w01/special_mask.png",
+      "colorSpace": "linear"
+    },
+    "screen01": {
+      "file": "textures/weapon/w01/screen01.png",
+      "identifier": "blockdelta:textures/weapon/w01/screen01.png",
+      "colorSpace": "linear"
+    },
+    "screen02": {
+      "file": "textures/weapon/w01/screen02.png",
+      "identifier": "blockdelta:textures/weapon/w01/screen02.png",
+      "colorSpace": "srgb_assumed"
+    },
+    "circuit": {
+      "file": "textures/weapon/w01/circuit.png",
+      "identifier": "blockdelta:textures/weapon/w01/circuit.png",
+      "colorSpace": "linear"
+    },
+    "space": {
+      "file": "textures/weapon/w01/space.png",
+      "identifier": "blockdelta:textures/weapon/w01/space.png",
+      "colorSpace": "srgb_assumed"
+    },
+    "energy_pattern": {
+      "file": "textures/weapon/w01/energy_pattern.png",
+      "identifier": "blockdelta:textures/weapon/w01/energy_pattern.png",
+      "colorSpace": "linear"
+    }
+  },
+  "clips": {
+    "idle": {
+      "fps": 30.0,
+      "duration": 3.6666667,
+      "rateScale": 1.0,
+      "curves": {
+        "EnergyIntensity_Line": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Line",
+          "CurveTypeFlags": 4
+        },
+        "EnergyIntensity_Pattern": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 3.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Pattern",
+          "CurveTypeFlags": 4
+        },
+        "EnergyOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyOn",
+          "CurveTypeFlags": 4
+        },
+        "EnergyWidth": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 0.01,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyWidth",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualOn",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualProgress": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualProgress",
+          "CurveTypeFlags": 4
+        },
+        "ScreenEmissiveStr": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScreenEmissiveStr",
+          "CurveTypeFlags": 4
+        },
+        "SparkleBaseIntensity": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "SparkleBaseIntensity",
+          "CurveTypeFlags": 4
+        }
+      }
+    },
+    "equip": {
+      "fps": 60.0,
+      "duration": 1.4666667,
+      "rateScale": 1.0,
+      "curves": {
+        "EnergyIntensity_Line": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.5,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 2.5,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 2.5,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Line",
+          "CurveTypeFlags": 4
+        },
+        "EnergyIntensity_Pattern": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 3.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 50.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 50.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 22.50294,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 50.0,
+                "ArriveTangent": 22.50294,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 22.50294,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 3.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 3.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 3.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Pattern",
+          "CurveTypeFlags": 4
+        },
+        "EnergyOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyOn",
+          "CurveTypeFlags": 4
+        },
+        "EnergyWidth": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.01,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.05,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.05,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.01,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 0.05,
+                "ArriveTangent": 0.01,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.01,
+                "ArriveTangent": 0.2,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyWidth",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.6667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualOn",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualProgress": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualProgress",
+          "CurveTypeFlags": 4
+        },
+        "ScreenEmissiveStr": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 20.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 20.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 5.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 20.0,
+                "ArriveTangent": 5.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 5.0,
+                "ArriveTangent": 2.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7667,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScreenEmissiveStr",
+          "CurveTypeFlags": 4
+        },
+        "SparkleBaseIntensity": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "SparkleBaseIntensity",
+          "CurveTypeFlags": 4
+        }
+      }
+    },
+    "inspect": {
+      "fps": 60.0,
+      "duration": 13.666667,
+      "rateScale": 1.0,
+      "curves": {
+        "EnergyIntensity_Line": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 0.0,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.5,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 2.5,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.98,
+                "Value": 2.5,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.3667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Line",
+          "CurveTypeFlags": 4
+        },
+        "EnergyIntensity_Pattern": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 3.0,
+                "ArriveTangent": 3.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.3667,
+                "Value": 3.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 50.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 0.0,
+                "ArriveTangent": 50.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 26.290249,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 50.0,
+                "ArriveTangent": 26.290249,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.98,
+                "Value": 26.290249,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.0,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 3.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.133,
+                "Value": 0.0,
+                "ArriveTangent": 3.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.3667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.2667,
+                "Value": 3.0,
+                "ArriveTangent": 7.3667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Pattern",
+          "CurveTypeFlags": 4
+        },
+        "EnergyOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.3667,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1333,
+                "Value": 0.0,
+                "ArriveTangent": 7.5333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyOn",
+          "CurveTypeFlags": 4
+        },
+        "EnergyWidth": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 0.01,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.05,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 0.05,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.01,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1,
+                "Value": 0.05,
+                "ArriveTangent": 0.01,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.133,
+                "Value": 0.01,
+                "ArriveTangent": 7.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyWidth",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.133,
+                "Value": 0.0,
+                "ArriveTangent": 7.5667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 8.1,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualOn",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualProgress": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 0.0,
+                "ArriveTangent": 1.1,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.3667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1,
+                "Value": 1.1,
+                "ArriveTangent": 7.3667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualProgress",
+          "CurveTypeFlags": 4
+        },
+        "ScreenEmissiveStr": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.3667,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 20.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 0.0,
+                "ArriveTangent": 20.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 5.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5667,
+                "Value": 20.0,
+                "ArriveTangent": 5.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.1,
+                "Value": 5.0,
+                "ArriveTangent": 2.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.5333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.2,
+                "Value": 2.0,
+                "ArriveTangent": 7.5333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 7.57,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScreenEmissiveStr",
+          "CurveTypeFlags": 4
+        },
+        "SparkleBaseIntensity": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.5333,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.57,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 7.9,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 8.27,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "SparkleBaseIntensity",
+          "CurveTypeFlags": 4
+        }
+      }
+    },
+    "equip_third_person": {
+      "fps": 60.0,
+      "duration": 1.4666667,
+      "rateScale": 1.0,
+      "curves": {
+        "EnergyIntensity_Line": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.5,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 2.5,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 2.5,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Line",
+          "CurveTypeFlags": 4
+        },
+        "EnergyIntensity_Pattern": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 3.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 50.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 50.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 22.50294,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 50.0,
+                "ArriveTangent": 22.50294,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 22.50294,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 3.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 3.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 3.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Pattern",
+          "CurveTypeFlags": 4
+        },
+        "EnergyOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyOn",
+          "CurveTypeFlags": 4
+        },
+        "EnergyWidth": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.01,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.05,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.05,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.01,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 0.05,
+                "ArriveTangent": 0.01,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.01,
+                "ArriveTangent": 0.2,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyWidth",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.6667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualOn",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualProgress": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualProgress",
+          "CurveTypeFlags": 4
+        },
+        "ScreenEmissiveStr": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 20.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 20.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 5.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 20.0,
+                "ArriveTangent": 5.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 5.0,
+                "ArriveTangent": 2.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7667,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScreenEmissiveStr",
+          "CurveTypeFlags": 4
+        },
+        "SparkleBaseIntensity": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "SparkleBaseIntensity",
+          "CurveTypeFlags": 4
+        }
+      }
+    },
+    "equip_prone": {
+      "fps": 60.0,
+      "duration": 1.4666667,
+      "rateScale": 1.0,
+      "curves": {
+        "EnergyIntensity_Line": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.5,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 2.5,
+                "ArriveTangent": 2.5,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 2.5,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Line",
+          "CurveTypeFlags": 4
+        },
+        "EnergyIntensity_Pattern": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 3.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 50.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 50.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 22.50294,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 50.0,
+                "ArriveTangent": 22.50294,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.63,
+                "Value": 22.50294,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 3.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.66,
+                "Value": 0.0,
+                "ArriveTangent": 3.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 3.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyIntensity_Pattern",
+          "CurveTypeFlags": 4
+        },
+        "EnergyOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyOn",
+          "CurveTypeFlags": 4
+        },
+        "EnergyWidth": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.01,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.05,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.05,
+                "ArriveTangent": 0.05,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.01,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 0.05,
+                "ArriveTangent": 0.01,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.01,
+                "ArriveTangent": 0.2,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "EnergyWidth",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualOn": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2667,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7,
+                "Value": 0.0,
+                "ArriveTangent": 0.2667,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.6667,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualOn",
+          "CurveTypeFlags": 4
+        },
+        "ScanManualProgress": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0333,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 1.0,
+                "ArriveTangent": 0.0333,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScanManualProgress",
+          "CurveTypeFlags": 4
+        },
+        "ScreenEmissiveStr": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0333,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 20.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 0.0,
+                "ArriveTangent": 20.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 5.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 20.0,
+                "ArriveTangent": 5.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 2.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6667,
+                "Value": 5.0,
+                "ArriveTangent": 2.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.7667,
+                "Value": 2.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.2333,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "ScreenEmissiveStr",
+          "CurveTypeFlags": 4
+        },
+        "SparkleBaseIntensity": {
+          "FloatCurve": {
+            "Keys": [
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.0,
+                "Value": 1.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2333,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.2667,
+                "Value": 0.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 1.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.6,
+                "Value": 0.0,
+                "ArriveTangent": 1.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              },
+              {
+                "InterpMode": "RCIM_Linear",
+                "TangentMode": "RCTM_Auto",
+                "TangentWeightMode": "RCTWM_WeightedNone",
+                "Time": 0.9,
+                "Value": 1.0,
+                "ArriveTangent": 0.0,
+                "ArriveTangentWeight": 0.0,
+                "LeaveTangent": 0.0,
+                "LeaveTangentWeight": 0.0
+              }
+            ],
+            "DefaultValue": 3.4028235e+38,
+            "PreInfinityExtrap": "RCCE_Constant",
+            "PostInfinityExtrap": "RCCE_Constant"
+          },
+          "CurveName": "SparkleBaseIntensity",
+          "CurveTypeFlags": 4
+        }
+      }
+    }
+  },
+  "counts": {
+    "curves": 40,
+    "keys": 145,
+    "defaultParameters": 107,
+    "instanceOverrides": 33,
+    "sharedCollectionParameters": 40
+  }
+}
