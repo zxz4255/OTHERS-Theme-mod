@@ -1,0 +1,1658 @@
+{
+  "formatVersion": 1,
+  "weaponFov": 85.0,
+  "fireInterval": 0.5,
+  "postFireTime": 0.30000001192092896,
+  "equipTime": 0.5,
+  "unEquipTime": 0.3499999940395355,
+  "overrideFireLoopPlayRate": 0.0,
+  "attackComboId": 20,
+  "openAttackCombo": true,
+  "comboInputBufferCapacity": 1,
+  "comboInputBufferLifetime": 0.5,
+  "userOverride": {
+    "specialEquipProbability": 0.3,
+    "inspectKey": "Y",
+    "inspectRetrigger": "restartImmediately",
+    "inspectAllowedDuring": [
+      "idle",
+      "inspect"
+    ],
+    "inspectBlockedDuring": [
+      "equip",
+      "equip_special",
+      "attack1",
+      "attack2",
+      "attack3"
+    ],
+    "attackChain": "allowNextAtRecoveryStart",
+    "attackRestartWindow": "restartStartOrAnimationMidpoint",
+    "finishBlendDuration": 0.2,
+    "resetCombo": "onRestartBoundaryInputOrAnimationCompleteOrUnequipped"
+  },
+  "clips": {
+    "idle": {
+      "duration": 0.93333334,
+      "frames": 57,
+      "rateScale": null,
+      "blendIn": null,
+      "blendOut": null,
+      "blendSource": null,
+      "declaredAdditiveAnimType": null,
+      "soundMarkers": [],
+      "notifies": [],
+      "curves": [],
+      "weaponSequence": {
+        "duration": 3.6666667,
+        "frames": 111,
+        "curves": [
+          {
+            "name": "EnergyIntensity_Line",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyIntensity_Pattern",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyOn",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyWidth",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 0.01,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualOn",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualProgress",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScreenEmissiveStr",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 2.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "SparkleBaseIntensity",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          }
+        ]
+      }
+    },
+    "equip": {
+      "duration": 1.4666667,
+      "frames": 89,
+      "rateScale": null,
+      "blendIn": null,
+      "blendOut": null,
+      "blendSource": null,
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e02",
+          "start": 0.004761429,
+          "end": 1.4031565,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [
+        {
+          "name": "GPAnimBreak",
+          "time": 0.5
+        }
+      ],
+      "curves": [
+        {
+          "name": "ForceIdlePose",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 2.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 0.083333336,
+              "value": 1.981727,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.10000001,
+              "value": 1.858249,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.116666675,
+              "value": 1.7347708,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.18333334,
+              "value": 1.2408587,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.20000002,
+              "value": 1.1173806,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.21666668,
+              "value": 0.99390244,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.23333335,
+              "value": 0.8704245,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.33333334,
+              "value": 0.12955618,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.35000002,
+              "value": 0.006078124,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.36666667,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ],
+      "weaponSequence": {
+        "duration": 1.4666667,
+        "frames": 89,
+        "curves": [
+          {
+            "name": "EnergyIntensity_Line",
+            "keys": [
+              {
+                "time": 0.2333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.5,
+                "leaveTangent": 2.5
+              },
+              {
+                "time": 0.2667,
+                "value": 2.5,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.5
+              },
+              {
+                "time": 0.63,
+                "value": 2.5,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 0.0333
+              },
+              {
+                "time": 0.66,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.0333,
+                "leaveTangent": 0.2333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyIntensity_Pattern",
+            "keys": [
+              {
+                "time": 0.0333,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 50.0
+              },
+              {
+                "time": 0.2333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 50.0,
+                "leaveTangent": 22.50294
+              },
+              {
+                "time": 0.2667,
+                "value": 50.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 22.50294
+              },
+              {
+                "time": 0.63,
+                "value": 22.50294,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 3.0
+              },
+              {
+                "time": 0.66,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 3.0,
+                "leaveTangent": 0.0333
+              },
+              {
+                "time": 0.9,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.0333,
+                "leaveTangent": 0.2667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyOn",
+            "keys": [
+              {
+                "time": 0.0333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0,
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 0.2667,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 0.6667,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 0.2333
+              },
+              {
+                "time": 0.7,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.2333,
+                "leaveTangent": 0.2667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyWidth",
+            "keys": [
+              {
+                "time": 0.2333,
+                "value": 0.01,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.05,
+                "leaveTangent": 0.05
+              },
+              {
+                "time": 0.2667,
+                "value": 0.05,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.05,
+                "leaveTangent": 0.01
+              },
+              {
+                "time": 0.6667,
+                "value": 0.05,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.01,
+                "leaveTangent": 0.2
+              },
+              {
+                "time": 0.7,
+                "value": 0.01,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.2,
+                "leaveTangent": 0.2333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualOn",
+            "keys": [
+              {
+                "time": 0.2,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0,
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 0.2333,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 0.6667,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 0.2667
+              },
+              {
+                "time": 0.7,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.2667,
+                "leaveTangent": 0.6667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualProgress",
+            "keys": [
+              {
+                "time": 0.2667,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0,
+                "leaveTangent": 0.0333
+              },
+              {
+                "time": 0.6667,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.0333,
+                "leaveTangent": 0.2333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScreenEmissiveStr",
+            "keys": [
+              {
+                "time": 0.0333,
+                "value": 2.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 20.0
+              },
+              {
+                "time": 0.2333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 20.0,
+                "leaveTangent": 5.0
+              },
+              {
+                "time": 0.2667,
+                "value": 20.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 5.0,
+                "leaveTangent": 2.0
+              },
+              {
+                "time": 0.6667,
+                "value": 5.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.0
+              },
+              {
+                "time": 0.7667,
+                "value": 2.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 0.2333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "SparkleBaseIntensity",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 0.2333,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear"
+              },
+              {
+                "time": 0.2667,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 0.6,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 0.9,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          }
+        ]
+      }
+    },
+    "equip_special": {
+      "duration": 1.1666666,
+      "frames": 71,
+      "rateScale": null,
+      "blendIn": null,
+      "blendOut": null,
+      "blendSource": null,
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e03",
+          "start": 0.009031732,
+          "end": 0.6814587,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [
+        {
+          "name": "GPAnimBreak",
+          "time": 0.5
+        }
+      ],
+      "curves": [
+        {
+          "name": "ForceIdlePose",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 0.59999996,
+              "value": 0.999931,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.6166666,
+              "value": 0.8965932,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.6333333,
+              "value": 0.65667546,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.65,
+              "value": 0.3685816,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.6666666,
+              "value": 0.1207127,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.6833333,
+              "value": 0.0014705658,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.6999999,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ]
+    },
+    "attack1": {
+      "duration": 1.5666667,
+      "frames": 95,
+      "rateScale": null,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "blendSource": "attack_montage",
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e07",
+          "start": 0.06004655,
+          "end": 0.7918222,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        },
+        {
+          "event": "e04",
+          "start": 0.57237875,
+          "end": 1.1420188,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [],
+      "curves": [
+        {
+          "name": "UseProneIdle_FPP",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 1.0833334,
+              "value": 0.9575632,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1,
+              "value": 0.6532242,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1166667,
+              "value": 0.34888518,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1333334,
+              "value": 0.044543922,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1500001,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "UnlockPronePlane",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 0.9833334,
+              "value": 0.73011816,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0166668,
+              "value": 0.076901495,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0333334,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "ForceIdlePose",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 0.9666667,
+              "value": 0.9984683,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 0.9833334,
+              "value": 0.87607217,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0,
+              "value": 0.62295437,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0166668,
+              "value": 0.33120936,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0333334,
+              "value": 0.092941105,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0500001,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ]
+    },
+    "attack2": {
+      "duration": 1.7166667,
+      "frames": 104,
+      "rateScale": null,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "blendSource": "attack_montage",
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e08",
+          "start": 0.031050628,
+          "end": 0.798507,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        },
+        {
+          "event": "e05",
+          "start": 0.5937427,
+          "end": 1.5917449,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [],
+      "curves": [
+        {
+          "name": "UseProneIdle_FPP",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 1.0500001,
+              "value": 0.9163138,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1,
+              "value": 0.0028095841,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1166667,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "ForceAnimWalk",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 0.9666667,
+              "value": 0.91452587,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0,
+              "value": 0.47161222,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0333334,
+              "value": 0.028697014,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0500001,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "UnlockPronePlane",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 1.0333334,
+              "value": 0.84072715,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0833334,
+              "value": 0.0287202,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "ForceIdlePose",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 1.0666667,
+              "value": 0.9484315,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.0833334,
+              "value": 0.7665172,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1,
+              "value": 0.5153798,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1166667,
+              "value": 0.26045263,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1333334,
+              "value": 0.067168236,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.1500001,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ]
+    },
+    "attack3": {
+      "duration": 2.6666667,
+      "frames": 161,
+      "rateScale": null,
+      "blendIn": 0.02,
+      "blendOut": 0.2,
+      "blendSource": "attack_montage",
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e09",
+          "start": 0.15931992,
+          "end": 0.8302492,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        },
+        {
+          "event": "e06",
+          "start": 0.9227225,
+          "end": 2.1610603,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [],
+      "curves": [
+        {
+          "name": "UseProneIdle_FPP",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 2.1833334,
+              "value": 0.95027775,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.2166667,
+              "value": 0.70201266,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.2333333,
+              "value": 0.57788,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.25,
+              "value": 0.4537475,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.266667,
+              "value": 0.32961315,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.2833335,
+              "value": 0.20548064,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.3000002,
+              "value": 0.08134806,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.3166668,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "ForceAnimWalk",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 1.95,
+              "value": 0.76849186,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.9666668,
+              "value": 0.5145325,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 1.9833335,
+              "value": 0.26057488,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.0,
+              "value": 0.0066191554,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.016667,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "UnlockPronePlane",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 2.1833334,
+              "value": 0.9096841,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.25,
+              "value": 0.0077829957,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 2.266667,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ]
+    },
+    "inspect": {
+      "duration": 13.666667,
+      "frames": 821,
+      "rateScale": null,
+      "blendIn": null,
+      "blendOut": null,
+      "blendSource": null,
+      "declaredAdditiveAnimType": "AAT_LocalSpaceBase",
+      "soundMarkers": [
+        {
+          "event": "e01",
+          "start": 0.027165411,
+          "end": 13.277819,
+          "stopOnSequenceExit": true,
+          "onlyFirstPerson": true
+        }
+      ],
+      "notifies": [],
+      "curves": [
+        {
+          "name": "ForceAnimWalk",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 12.516667,
+              "value": 0.9718862,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.633334,
+              "value": 0.58318,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.650001,
+              "value": 0.5276515,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.666667,
+              "value": 0.4721229,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.683334,
+              "value": 0.41659123,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.700001,
+              "value": 0.36106265,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.716667,
+              "value": 0.30553412,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.733334,
+              "value": 0.25000554,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.750001,
+              "value": 0.19447386,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.766667,
+              "value": 0.13894528,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.783334,
+              "value": 0.08341676,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.800001,
+              "value": 0.02788502,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.816668,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        },
+        {
+          "name": "ForceIdlePose",
+          "keys": [
+            {
+              "time": 0.0,
+              "value": 1.0,
+              "interpolation": "RCIM_Constant"
+            },
+            {
+              "time": 11.866668,
+              "value": 0.9989564,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.883334,
+              "value": 0.99338603,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.900001,
+              "value": 0.9832669,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.916667,
+              "value": 0.9688902,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.933334,
+              "value": 0.9505459,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.950001,
+              "value": 0.92852736,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.966667,
+              "value": 0.9031247,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 11.983334,
+              "value": 0.8746292,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.000001,
+              "value": 0.84333,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.016667,
+              "value": 0.809522,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.033334,
+              "value": 0.77349454,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.05,
+              "value": 0.73553884,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.066668,
+              "value": 0.6959437,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.083334,
+              "value": 0.655005,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.1,
+              "value": 0.61301136,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.116668,
+              "value": 0.5702518,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.133334,
+              "value": 0.5270222,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.150001,
+              "value": 0.4836113,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.166667,
+              "value": 0.44031036,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.183334,
+              "value": 0.39740807,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.200001,
+              "value": 0.3552004,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.216667,
+              "value": 0.31397623,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.233334,
+              "value": 0.2740265,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.250001,
+              "value": 0.23564047,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.266667,
+              "value": 0.19911349,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.283334,
+              "value": 0.1647346,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.3,
+              "value": 0.13279492,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.316668,
+              "value": 0.10358399,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.333334,
+              "value": 0.07739651,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.35,
+              "value": 0.0545215,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.366668,
+              "value": 0.03524953,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.383334,
+              "value": 0.019873857,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.400001,
+              "value": 0.008684218,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.416667,
+              "value": 0.001972258,
+              "interpolation": "RCIM_Linear"
+            },
+            {
+              "time": 12.433334,
+              "value": 0.0,
+              "interpolation": "RCIM_Linear"
+            }
+          ],
+          "preInfinityExtrap": "RCCE_Constant",
+          "postInfinityExtrap": "RCCE_Constant"
+        }
+      ],
+      "weaponSequence": {
+        "duration": 13.666667,
+        "frames": 821,
+        "curves": [
+          {
+            "name": "EnergyIntensity_Line",
+            "keys": [
+              {
+                "time": 7.5333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.5,
+                "leaveTangent": 2.5
+              },
+              {
+                "time": 7.5667,
+                "value": 2.5,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.5
+              },
+              {
+                "time": 7.98,
+                "value": 2.5,
+                "interpolation": "RCIM_Linear"
+              },
+              {
+                "time": 8.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 7.3667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyIntensity_Pattern",
+            "keys": [
+              {
+                "time": 0.0,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 3.0
+              },
+              {
+                "time": 7.3667,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 50.0
+              },
+              {
+                "time": 7.5333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 50.0,
+                "leaveTangent": 26.290249
+              },
+              {
+                "time": 7.5667,
+                "value": 50.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 26.290249
+              },
+              {
+                "time": 7.98,
+                "value": 26.290249,
+                "interpolation": "RCIM_Linear"
+              },
+              {
+                "time": 8.0,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 3.0
+              },
+              {
+                "time": 8.133,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 3.0,
+                "leaveTangent": 7.3667
+              },
+              {
+                "time": 8.2667,
+                "value": 3.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.3667,
+                "leaveTangent": 7.5667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyOn",
+            "keys": [
+              {
+                "time": 7.3667,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0,
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 7.5667,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 8.1,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 7.5333
+              },
+              {
+                "time": 8.1333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.5333,
+                "leaveTangent": 7.5667
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "EnergyWidth",
+            "keys": [
+              {
+                "time": 7.5333,
+                "value": 0.01,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.05,
+                "leaveTangent": 0.05
+              },
+              {
+                "time": 7.5667,
+                "value": 0.05,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.05,
+                "leaveTangent": 0.01
+              },
+              {
+                "time": 8.1,
+                "value": 0.05,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 0.01,
+                "leaveTangent": 7.5
+              },
+              {
+                "time": 8.133,
+                "value": 0.01,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.5,
+                "leaveTangent": 7.5333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualOn",
+            "keys": [
+              {
+                "time": 7.5,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0,
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 7.5333,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 8.1,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 7.5667
+              },
+              {
+                "time": 8.133,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.5667,
+                "leaveTangent": 8.1
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScanManualProgress",
+            "keys": [
+              {
+                "time": 7.5667,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.1,
+                "leaveTangent": 7.3667
+              },
+              {
+                "time": 8.1,
+                "value": 1.1,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.3667,
+                "leaveTangent": 7.5333
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "ScreenEmissiveStr",
+            "keys": [
+              {
+                "time": 7.3667,
+                "value": 2.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 20.0
+              },
+              {
+                "time": 7.5333,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 20.0,
+                "leaveTangent": 5.0
+              },
+              {
+                "time": 7.5667,
+                "value": 20.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 5.0,
+                "leaveTangent": 2.0
+              },
+              {
+                "time": 8.1,
+                "value": 5.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 2.0,
+                "leaveTangent": 7.5333
+              },
+              {
+                "time": 8.2,
+                "value": 2.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 7.5333,
+                "leaveTangent": 7.57
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          },
+          {
+            "name": "SparkleBaseIntensity",
+            "keys": [
+              {
+                "time": 7.5333,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear"
+              },
+              {
+                "time": 7.57,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "leaveTangent": 1.0
+              },
+              {
+                "time": 7.9,
+                "value": 0.0,
+                "interpolation": "RCIM_Linear",
+                "arriveTangent": 1.0
+              },
+              {
+                "time": 8.27,
+                "value": 1.0,
+                "interpolation": "RCIM_Linear"
+              }
+            ],
+            "preInfinityExtrap": "RCCE_Constant",
+            "postInfinityExtrap": "RCCE_Constant"
+          }
+        ]
+      }
+    }
+  },
+  "combos": [
+    {
+      "clip": "attack1",
+      "section": "Attack1",
+      "attackTime": 1.5670000314712524,
+      "castTime": 0.23000000417232513,
+      "backswingTime": 0.20000000298023224,
+      "waitTime": 0.25,
+      "castBeforeTime": 0.10000000149011612,
+      "castAfterTime": 0.10000000149011612,
+      "forceBreakTime": 0.019999999552965164,
+      "recoveryStart": 0.57237875,
+      "montage": {
+        "startPos": 0.0,
+        "animStartTime": 0.0,
+        "animEndTime": 1.5666667,
+        "animPlayRate": 1.0,
+        "loopingCount": 1,
+        "nextSectionName": "None"
+      }
+    },
+    {
+      "clip": "attack2",
+      "section": "Attack2",
+      "attackTime": 1.7170000076293945,
+      "castTime": 0.20999999344348907,
+      "backswingTime": 0.20000000298023224,
+      "waitTime": 0.25,
+      "castBeforeTime": 0.10000000149011612,
+      "castAfterTime": 0.10000000149011612,
+      "forceBreakTime": 0.019999999552965164,
+      "recoveryStart": 0.5937427,
+      "montage": {
+        "startPos": 1.5666667,
+        "animStartTime": 0.0,
+        "animEndTime": 1.7166667,
+        "animPlayRate": 1.0,
+        "loopingCount": 1,
+        "nextSectionName": "None"
+      }
+    },
+    {
+      "clip": "attack3",
+      "section": "Attack3",
+      "attackTime": 2.6670000553131104,
+      "castTime": 0.3499999940395355,
+      "backswingTime": 0.4000000059604645,
+      "waitTime": 0.25,
+      "castBeforeTime": 0.10000000149011612,
+      "castAfterTime": 0.10000000149011612,
+      "forceBreakTime": 0.019999999552965164,
+      "recoveryStart": 0.9227225,
+      "montage": {
+        "startPos": 3.2833333,
+        "animStartTime": 0.0,
+        "animEndTime": 2.6666667,
+        "animPlayRate": 1.0,
+        "loopingCount": 1,
+        "nextSectionName": "None"
+      }
+    }
+  ]
+}

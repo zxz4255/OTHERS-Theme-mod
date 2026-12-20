@@ -1,0 +1,22 @@
+{
+  "notification_toggle_enable": {
+    "sounds": [
+      "liquidbounce:notification_toggle_enable"
+    ]
+  },
+  "notification_toggle_disable": {
+    "sounds": [
+      "liquidbounce:notification_toggle_disable"
+    ]
+  },
+  "clickgui_open": {
+    "sounds": [
+      "liquidbounce:clickgui_open"
+    ]
+  },
+  "clickgui_close": {
+    "sounds": [
+      "liquidbounce:clickgui_close"
+    ]
+  }
+}
