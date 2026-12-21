@@ -1,0 +1,240 @@
+/*
+ * This file is part of LiquidBounce (https://github.com/CCBlueX/LiquidBounce)
+ *
+ * Copyright (c) 2015 - 2026 CCBlueX
+ *
+ * LiquidBounce is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * LiquidBounce is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with LiquidBounce. If not, see <https://www.gnu.org/licenses/>.
+ */
+package net.ccbluex.liquidbounce.injection.mixins.minecraft.render;
+
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
+import com.llamalad7.mixinextras.injector.v2.WrapWithCondition;
+import com.llamalad7.mixinextras.sugar.Local;
+import com.mojang.blaze3d.framegraph.FrameGraphBuilder;
+import com.mojang.blaze3d.framegraph.FramePass;
+import com.mojang.blaze3d.pipeline.RenderTarget;
+import com.mojang.blaze3d.resource.GraphicsResourceAllocator;
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.renderpearl.api.buffers.GpuBufferSlice;
+import net.ccbluex.liquidbounce.LiquidBounce;
+import net.ccbluex.liquidbounce.event.EventManager;
+import net.ccbluex.liquidbounce.event.events.DrawOutlinesEvent;
+import net.ccbluex.liquidbounce.event.events.WorldFeatureSubmitEvent;
+import net.ccbluex.liquidbounce.features.module.modules.render.*;
+import net.ccbluex.liquidbounce.features.module.modules.render.customambience.ModuleCustomAmbience;
+import net.ccbluex.liquidbounce.features.module.modules.render.skybox.SkyboxRenderer;
+import net.ccbluex.liquidbounce.utils.collection.Pools;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.LevelRenderer;
+import net.minecraft.client.renderer.SubmitNodeCollector;
+import net.minecraft.client.renderer.SubmitNodeStorage;
+import net.minecraft.client.renderer.state.level.CameraRenderState;
+import net.minecraft.client.renderer.state.level.LevelRenderState;
+import org.joml.Vector4f;
+import org.joml.Vector4fc;
+import org.objectweb.asm.Opcodes;
+import org.spongepowered.asm.mixin.Final;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+import java.util.List;
+import java.util.Locale;
+
+@Mixin(LevelRenderer.class)
+public abstract class MixinLevelRenderer {
+
+    @Final
+    @Shadow
+    private SubmitNodeStorage submitNodeStorage;
+
+    @Final
+    @Shadow
+    private RenderTarget entityOutlineTarget;
+
+    @Shadow
+    private boolean currentFrameRendersEntityOutline;
+
+    @Inject(method = "blitEntityOutline", at = @At("HEAD"), cancellable = true)
+    private void liquid_bounce$glowEspHalo(CallbackInfo ci) {
+        if (currentFrameRendersEntityOutline) {
+            var mainTarget = Minecraft.getInstance().gameRenderer.mainRenderTarget();
+            boolean pharosRendered = net.ccbluex.liquidbounce.render.engine.EspPharosRenderer.render(mainTarget);
+            boolean glowRendered = net.ccbluex.liquidbounce.render.engine.GlowEspRenderer.render(mainTarget);
+            boolean emissionRendered = net.ccbluex.liquidbounce.render.engine.EntityEmissionRenderer.render(mainTarget);
+            boolean suppressForGlow = glowRendered && net.ccbluex.liquidbounce.render.engine.GlowEspRenderer.shouldSuppressVanillaBlit();
+            boolean suppressForPharos = pharosRendered && net.ccbluex.liquidbounce.render.engine.EspPharosRenderer.shouldSuppressVanillaBlit();
+            boolean suppressForEmission = emissionRendered && net.ccbluex.liquidbounce.render.engine.EntityEmissionRenderer.shouldSuppressVanillaBlit();
+            if (suppressForGlow || suppressForPharos || suppressForEmission) {
+                ci.cancel();
+            }
+        } else {
+            net.ccbluex.liquidbounce.features.module.modules.render.ModuleGlowESP.resetFrameFlags();
+            net.ccbluex.liquidbounce.features.module.modules.render.ModuleEntityEmission.resetFrameFlags();
+        }
+    }
+
+    @Unique
+    private boolean liquid_bounce$hasCustomOutlineMesh = false;
+
+    @Inject(
+        method = "render",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/client/renderer/LevelRenderer;submitFeatures(Lnet/minecraft/client/renderer/state/level/LevelRenderState;Lnet/minecraft/client/renderer/SubmitNodeCollector;Z)V"
+        )
+    )
+    private void hookWorldFeatureSubmit(CallbackInfo ci) {
+        ModuleChams.INSTANCE.beginFrame();
+        ModuleHitAfterimage.INSTANCE.submitFrame();
+        var poseStack = Pools.MatStack.borrow();
+
+        EventManager.INSTANCE.callEvent(new WorldFeatureSubmitEvent(
+            poseStack,
+            Minecraft.getInstance().gameRenderer.mainCamera(),
+            this.submitNodeStorage
+        ));
+
+        Pools.MatStack.recycle(poseStack);
+    }
+
+    @Inject(
+        method = "render",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/client/renderer/LevelRenderer;submitFeatures(Lnet/minecraft/client/renderer/state/level/LevelRenderState;Lnet/minecraft/client/renderer/SubmitNodeCollector;Z)V",
+            shift = At.Shift.AFTER
+        )
+    )
+    private void clearChamsEntityContext(CallbackInfo ci) {
+        ModuleChams.INSTANCE.clearEntityContext();
+    }
+
+    @ModifyArg(
+        method = "lambda$render$0",
+        at = @At(value = "INVOKE", target = "Lcom/mojang/renderpearl/api/commands/CommandEncoder;clearColorAndDepthTextures(Lcom/mojang/renderpearl/api/textures/GpuTexture;Lorg/joml/Vector4fc;Lcom/mojang/renderpearl/api/textures/GpuTexture;D)V"),
+        index = 1
+    )
+    private Vector4fc customFogClearColor(Vector4fc original) {
+        Vector4fc modified = ModuleCustomAmbience.FogValueGroup.INSTANCE.modifyClearColor(original);
+        return modified;
+    }
+
+    @Inject(
+        method = "lambda$render$0",
+        at = @At(
+            value = "INVOKE",
+            target = "Lcom/mojang/renderpearl/api/commands/CommandEncoder;clearColorAndDepthTextures(Lcom/mojang/renderpearl/api/textures/GpuTexture;Lorg/joml/Vector4fc;Lcom/mojang/renderpearl/api/textures/GpuTexture;D)V",
+            shift = At.Shift.AFTER
+        )
+    )
+    private void renderCustomSkyboxAfterClear(CallbackInfo ci) {
+        SkyboxRenderer.renderScheduledPass();
+    }
+
+    @Inject(method = "lambda$addMainPass$0", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/LevelRenderer;executeOutline(Lnet/minecraft/client/renderer/feature/FeatureRenderDispatcher$PreparedFrame;)V", shift = At.Shift.AFTER))
+    private void onRenderGlow(CallbackInfo ci) {
+        net.ccbluex.liquidbounce.render.engine.EspPharosRenderer.invalidateMask();
+        net.ccbluex.liquidbounce.render.engine.GlowEspRenderer.invalidateMask();
+        net.ccbluex.liquidbounce.render.engine.EntityEmissionRenderer.invalidateMask();
+        var minecraft = Minecraft.getInstance();
+        var entityOutlineFb = entityOutlineTarget;
+        if (entityOutlineFb == null
+            || !minecraft.gameRenderer.gameRenderState().levelRenderState.shouldShowEntityOutlines) {
+            net.ccbluex.liquidbounce.features.module.modules.render.ModuleGlowESP.resetFrameFlags();
+            net.ccbluex.liquidbounce.features.module.modules.render.ModuleEntityEmission.resetFrameFlags();
+            return;
+        }
+
+        liquid_bounce$hasCustomOutlineMesh = false;
+        var matrixStack = Pools.MatStack.borrow();
+        var event = new DrawOutlinesEvent(
+            entityOutlineFb, matrixStack,
+            minecraft.getDeltaTracker().getGameTimeDeltaPartialTick(false)
+        );
+        EventManager.INSTANCE.callEvent(event);
+        liquid_bounce$hasCustomOutlineMesh = event.getDirtyFlag();
+        Pools.MatStack.recycle(matrixStack);
+        net.ccbluex.liquidbounce.render.engine.EspPharosRenderer.captureMask(
+            entityOutlineFb, currentFrameRendersEntityOutline);
+        net.ccbluex.liquidbounce.render.engine.GlowEspRenderer.captureMask(
+            entityOutlineFb, currentFrameRendersEntityOutline);
+        net.ccbluex.liquidbounce.render.engine.EntityEmissionRenderer.captureMask(
+            entityOutlineFb, currentFrameRendersEntityOutline);
+    }
+
+    @Inject(
+        method = "lambda$addMainPass$0",
+        at = @At(value = "INVOKE", target = "Lcom/mojang/blaze3d/platform/Lighting;setupFor(Lcom/mojang/blaze3d/platform/Lighting$Entry;)V", shift = At.Shift.AFTER)
+    )
+    private void prepareChamsRenderTarget(CallbackInfo ci) {
+        ModuleChams.INSTANCE.prepareFrame();
+        ModuleChams.INSTANCE.renderChams();
+        ModuleHitAfterimage.INSTANCE.prepareAndRender();
+    }
+
+    @Inject(
+        method = "render",
+        at = @At(
+            value = "INVOKE",
+            target = "Lcom/mojang/blaze3d/framegraph/FrameGraphBuilder;execute(Lcom/mojang/blaze3d/resource/GraphicsResourceAllocator;Lcom/mojang/blaze3d/framegraph/FrameGraphBuilder$Inspector;)V",
+            shift = At.Shift.BEFORE
+        )
+    )
+    private void scheduleChamsComposite(GraphicsResourceAllocator resourceAllocator, boolean renderOutline, CameraRenderState cameraState, GpuBufferSlice terrainFog, Vector4f fogColor, boolean shouldRenderSky, boolean consistentDepthRequired, CallbackInfo ci, @Local(name = "frame") FrameGraphBuilder frame) {
+        if (!ModuleChams.INSTANCE.getRunning() && !ModuleHitAfterimage.INSTANCE.getRunning()) {
+            return;
+        }
+        FramePass pass = frame.addPass((LiquidBounce.CLIENT_NAME + ' ' + ModuleChams.INSTANCE.getName()).toLowerCase(Locale.ROOT));
+        pass.disableCulling();
+        pass.executes(() -> {
+            var mainTarget = Minecraft.getInstance().gameRenderer.mainRenderTarget();
+            ModuleChams.INSTANCE.compositeIfNeeded(mainTarget);
+            ModuleHitAfterimage.INSTANCE.compositeIfNeeded(mainTarget);
+        });
+    }
+
+    @ModifyExpressionValue(
+        method = {"submitFeatures", "lambda$addMainPass$0"},
+        at = @At(value = "FIELD", target = "Lnet/minecraft/client/renderer/state/level/LevelRenderState;shouldShowEntityOutlines:Z", opcode = Opcodes.GETFIELD)
+    )
+    private boolean includeCustomOutlines(boolean original) {
+        return original || liquid_bounce$hasCustomOutlineMesh;
+    }
+
+    @ModifyExpressionValue(
+        method = {"render", "addMainPass"},
+        at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/feature/FeatureRenderDispatcher$PreparedFrame;hasAnyOutline()Z")
+    )
+    private boolean includeCustomOutlineTargetInMainPass(boolean original) {
+        return original || liquid_bounce$hasCustomOutlineMesh || ModuleGlowESP.INSTANCE.hasBlockMask();
+    }
+
+    @Inject(method = "submitBlockOutline", at = @At("HEAD"), cancellable = true)
+    private void cancelBlockOutline(PoseStack poseStack, SubmitNodeCollector submitNodeCollector, LevelRenderState levelRenderState, CallbackInfo ci) {
+        if (ModuleBlockOutline.INSTANCE.getRunning()) {
+            ci.cancel();
+        }
+    }
+
+    @WrapWithCondition(method = "submitBlockDestroyAnimation", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/SubmitNodeCollector;submitBreakingBlockModel(Lcom/mojang/blaze3d/vertex/PoseStack;Ljava/util/List;IZ)V"))
+    private boolean cancelRenderBreakingTexture(SubmitNodeCollector instance, PoseStack poseStack, List<?> list, int i, boolean b) {
+        return ModuleAntiBlind.canRender(DoRender.BLOCK_BREAK_OVERLAY);
+    }
+
+}
