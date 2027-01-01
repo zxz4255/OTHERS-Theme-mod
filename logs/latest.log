@@ -1,0 +1,11 @@
+[15:10:58] [main/WARN]: Skipping invalid ClickGUI panel 'Broken'
+java.lang.NumberFormatException: For input string: "bad"
+	at java.base/jdk.internal.math.FloatingDecimal.check(FloatingDecimal.java:2324)
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:1928)
+	at java.base/jdk.internal.math.FloatingDecimal.parseFloat(FloatingDecimal.java:122)
+	at java.base/java.lang.Float.parseFloat(Float.java:597)
+	at com.google.gson.JsonPrimitive.getAsFloat(JsonPrimitive.java:205)
+	at net.ccbluex.liquidbounce.ui.clickgui.ClickGuiLayoutStore.ensureLoaded$lambda$1$4$finite(ClickGuiLayoutStore.kt:116)
+	at net.ccbluex.liquidbounce.ui.clickgui.ClickGuiLayoutStore.ensureLoaded(ClickGuiLayoutStore.kt:118)
+	at net.ccbluex.liquidbounce.ui.clickgui.ClickGuiLayoutStore.panelFor(ClickGuiLayoutStore.kt:135)
+	at PersistenceRegressionKt.main(PersistenceRegression.kt:23)
