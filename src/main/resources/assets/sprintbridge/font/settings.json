@@ -1,0 +1,6 @@
+{
+  "providers": [
+    { "type": "ttf", "file": "sprintbridge:nunito.ttf", "size": 12, "oversample": 5, "shift": [0, 0] },
+    { "type": "reference", "id": "minecraft:default" }
+  ]
+}

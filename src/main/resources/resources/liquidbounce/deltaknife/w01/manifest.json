@@ -1,0 +1,339 @@
+{
+  "name": "重塑",
+  "weapon_id": 18100000029,
+  "skin_id": 28101250029,
+  "format": {
+    "model": "RBM1",
+    "animations": "RBA1",
+    "hands": "RBH2",
+    "endianness": "big",
+    "strings": "DataInputStream.readUTF-compatible ASCII",
+    "matrix_order": "column_major"
+  },
+  "models": [
+    {
+      "file": "first_person.bin",
+      "primitives": [
+        {
+          "material": "blade",
+          "vertices": 9122,
+          "triangles": 11416
+        },
+        {
+          "material": "screen",
+          "vertices": 1091,
+          "triangles": 1480
+        }
+      ]
+    },
+    {
+      "file": "world.bin",
+      "primitives": [
+        {
+          "material": "blade",
+          "vertices": 4723,
+          "triangles": 5406
+        },
+        {
+          "material": "screen",
+          "vertices": 671,
+          "triangles": 882
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "material": "blade",
+      "file": "textures/weapon/w01/blade.png"
+    },
+    {
+      "material": "screen",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "file": "textures/weapon/w01/screen.png"
+    }
+  ],
+  "animations": {
+    "file": "animations.bin",
+    "clips": [
+      {
+        "name": "idle",
+        "fps": 30.0,
+        "frames": 111,
+        "last_frame_seconds": 3.6666666666666665
+      },
+      {
+        "name": "equip",
+        "fps": 60.0,
+        "frames": 89,
+        "last_frame_seconds": 1.4666666666666666
+      },
+      {
+        "name": "inspect",
+        "fps": 60.0,
+        "frames": 821,
+        "last_frame_seconds": 13.666666666666666
+      }
+    ]
+  },
+  "hands": {
+    "file": "hands.bin",
+    "clips": [
+      {
+        "name": "idle",
+        "fps": 60.0,
+        "frames": 57,
+        "last_frame_seconds": 0.9333333333333333
+      },
+      {
+        "name": "equip",
+        "fps": 60.0,
+        "frames": 89,
+        "last_frame_seconds": 1.4666666666666666
+      },
+      {
+        "name": "equip_special",
+        "fps": 60.000003814697266,
+        "frames": 71,
+        "last_frame_seconds": 1.1666665924920023
+      },
+      {
+        "name": "attack1",
+        "fps": 59.999996185302734,
+        "frames": 95,
+        "last_frame_seconds": 1.5666667662726572
+      },
+      {
+        "name": "attack2",
+        "fps": 60.0,
+        "frames": 104,
+        "last_frame_seconds": 1.7166666666666666
+      },
+      {
+        "name": "attack3",
+        "fps": 60.0,
+        "frames": 161,
+        "last_frame_seconds": 2.6666666666666665
+      },
+      {
+        "name": "inspect",
+        "fps": 60.0,
+        "frames": 821,
+        "last_frame_seconds": 13.666666666666666
+      },
+      {
+        "name": "walk",
+        "fps": 27.0,
+        "frames": 111,
+        "last_frame_seconds": 4.074074074074074
+      },
+      {
+        "name": "run",
+        "fps": 24.000001907348633,
+        "frames": 72,
+        "last_frame_seconds": 2.958333098226142
+      },
+      {
+        "name": "sprint",
+        "fps": 29.999998092651367,
+        "frames": 65,
+        "last_frame_seconds": 2.1333334689670225
+      },
+      {
+        "name": "sprint_enter",
+        "fps": 29.999998092651367,
+        "frames": 9,
+        "last_frame_seconds": 0.2666666836208778
+      },
+      {
+        "name": "sprint_exit",
+        "fps": 30.0,
+        "frames": 20,
+        "last_frame_seconds": 0.6333333333333333
+      },
+      {
+        "name": "movement_reference",
+        "fps": 30.0,
+        "frames": 6,
+        "last_frame_seconds": 0.16666666666666666
+      },
+      {
+        "name": "prone_idle",
+        "fps": 30.0,
+        "frames": 6,
+        "last_frame_seconds": 0.16666666666666666
+      },
+      {
+        "name": "prone_f",
+        "fps": 30.0,
+        "frames": 34,
+        "last_frame_seconds": 1.1
+      },
+      {
+        "name": "prone_b",
+        "fps": 29.999998092651367,
+        "frames": 37,
+        "last_frame_seconds": 1.2000000762939502
+      },
+      {
+        "name": "prone_l",
+        "fps": 30.0,
+        "frames": 27,
+        "last_frame_seconds": 0.8666666666666667
+      },
+      {
+        "name": "prone_r",
+        "fps": 30.0,
+        "frames": 27,
+        "last_frame_seconds": 0.8666666666666667
+      },
+      {
+        "name": "prone_exit",
+        "fps": 29.999998092651367,
+        "frames": 33,
+        "last_frame_seconds": 1.0666667344835112
+      },
+      {
+        "name": "prone_enter",
+        "fps": 29.999998092651367,
+        "frames": 33,
+        "last_frame_seconds": 1.0666667344835112
+      },
+      {
+        "name": "swim_idle",
+        "fps": 30.0,
+        "frames": 58,
+        "last_frame_seconds": 1.9
+      },
+      {
+        "name": "swim_f",
+        "fps": 30.0,
+        "frames": 41,
+        "last_frame_seconds": 1.3333333333333333
+      },
+      {
+        "name": "swim_b",
+        "fps": 29.999998092651367,
+        "frames": 37,
+        "last_frame_seconds": 1.2000000762939502
+      },
+      {
+        "name": "swim_l",
+        "fps": 30.0,
+        "frames": 39,
+        "last_frame_seconds": 1.2666666666666666
+      },
+      {
+        "name": "swim_r",
+        "fps": 30.0,
+        "frames": 39,
+        "last_frame_seconds": 1.2666666666666666
+      },
+      {
+        "name": "swim_up",
+        "fps": 30.000001907348633,
+        "frames": 40,
+        "last_frame_seconds": 1.299999917348231
+      },
+      {
+        "name": "swim_down",
+        "fps": 30.000001907348633,
+        "frames": 44,
+        "last_frame_seconds": 1.43333324220446
+      },
+      {
+        "name": "swim_sprint",
+        "fps": 29.999998092651367,
+        "frames": 33,
+        "last_frame_seconds": 1.0666667344835112
+      }
+    ],
+    "frame_bones": [
+      "b_IK_Gun",
+      "RightHand",
+      "LeftHand",
+      "RightForeArm",
+      "LeftForeArm"
+    ],
+    "camera_bone": "Camera_Joint",
+    "pose_formula": "inverse(cameraWorld) * boneWorld",
+    "minecraft_basis": {
+      "matrix_column_major": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "S = diag(-1, 1, -1, 1)",
+      "weapon_pose_with_retained_glb_geometry": "S * sourceCameraPose",
+      "minecraft_arm_pose": "Source wrist position, elbow-to-wrist direction and wrist roll retarget the rigid Minecraft arm; no animated grip constraint."
+    }
+  },
+  "bone_mapping": [
+    {
+      "index": 0,
+      "name": "Root",
+      "parent": -1
+    },
+    {
+      "index": 1,
+      "name": "b_IK_Hand_Root",
+      "parent": 0
+    },
+    {
+      "index": 2,
+      "name": "b_IK_Gun",
+      "parent": 1
+    },
+    {
+      "index": 3,
+      "name": "S_root",
+      "parent": 2
+    },
+    {
+      "index": 4,
+      "name": "Bone001",
+      "parent": 3
+    },
+    {
+      "index": 5,
+      "name": "Bone003",
+      "parent": 4
+    },
+    {
+      "index": 6,
+      "name": "Bone004",
+      "parent": 4
+    },
+    {
+      "index": 7,
+      "name": "Bone006",
+      "parent": 4
+    }
+  ],
+  "conversion": {
+    "frozen_bones": [
+      "Root",
+      "b_IK_Hand_Root",
+      "b_IK_Gun"
+    ],
+    "retained_weapon_animation": "S_root and its descendants retain decoded full local poses; additive animation was already resolved by the source exporter."
+  }
+}
